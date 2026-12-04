@@ -1,1 +1,0 @@
-import{n as e,r as t}from"./motion.D4OEnaQM.js";var n=document.querySelector(`[data-chain]`),r=[...n.querySelectorAll(`[data-step]`)];e(()=>{let e=e=>r.forEach((t,n)=>t.classList.toggle(`is-reached`,e>=n/r.length));e(0),t.create({trigger:n,start:`top 78%`,end:`center 42%`,onUpdate:t=>e(t.progress),onRefresh:t=>e(t.progress)})});
