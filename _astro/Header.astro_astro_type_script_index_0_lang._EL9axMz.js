@@ -1,0 +1,1 @@
+import{n as e,r as t}from"./motion.D4OEnaQM.js";var n=document.querySelector(`[data-header]`);e(()=>(t.create({start:0,end:`max`,onUpdate:e=>n.toggleAttribute(`data-away`,e.direction===1&&e.scroll()>innerHeight*.6)}),()=>n.removeAttribute(`data-away`)));
